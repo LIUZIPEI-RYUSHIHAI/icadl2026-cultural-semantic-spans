@@ -6,6 +6,8 @@
 
 This directory contains the compact reproducibility package accompanying the ICADL 2026 paper. It separates the instructions given to the human annotators from the prompts used by the two GPT segmentation systems.
 
+Terminological note: the annotation task constructs a full-coverage title inventory. The paper distinguishes qualifying cultural semantic spans from supporting functional units retained for alignment. For example, the recurrent construction `之図` may qualify as a title-forming span, whereas an isolated grammatical `の` or generic `図` is retained without thereby being classified as a cultural semantic span. The original annotator instructions below are preserved as issued.
+
 ## Contents
 
 - `human_annotation_guidelines.md`: the instructions used for the blind two-annotator study, with an English rendering for readers and the original Chinese instructions supplied to the annotators.
@@ -35,4 +37,10 @@ The prompts were generated without rewriting from the experiment implementation 
 
 ## Citation and license
 
-Repository URL, archival DOI, and licenses must be added before public release.
+The accompanying paper is Zipei Liu and Akira Maeda, *Operationalizing Cultural Semantic Spans in Low-Resource Heritage Metadata: Evidence from Japanese--Chinese Ukiyo-e Titles*, accepted as a short paper at ICADL 2026. Its proceedings citation and DOI are not yet available.
+
+Repository URL: https://github.com/LIUZIPEI-RYUSHIHAI/icadl2026-cultural-semantic-spans
+
+No archival DOI has been assigned. Until an archived release exists, cite the repository URL and the specific Git commit used; add an archival DOI here only after it has actually been minted.
+
+The original guidelines, prompts, and documentation in this release are licensed under CC BY 4.0. See [LICENSE.md](LICENSE.md) for terms and exclusions. The authors should confirm that all co-authors approve the public release and licensing before changing this repository's visibility.
